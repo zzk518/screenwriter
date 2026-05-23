@@ -1,0 +1,8 @@
+# 本地设置（含个人权限配置，不应分享）
+.claude/settings.local.json
+
+# 测试工作区（测试产物，不需要上传）
+charlie-screenwriter-workspace/
+
+# 压缩包
+*.rar
